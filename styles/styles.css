@@ -1,0 +1,427 @@
+:root{
+    --blanco: #ffffff;
+    --oscuro: #212121;
+    --primario: #ffc107;
+    --secundario: #0097a7;
+    --gris: #757575;
+    --grisClaro: hsla(165, 2%, 67%, 0.938);
+}
+
+
+html{
+    font-size: 62.5%;
+    box-sizing: border-box;
+    scroll-snap-type: y mandatory;
+}
+*,*:before,*:after{
+    box-sizing: inherit;
+}
+
+body{
+    font-size: 16px;
+    font-family: 'Krub', sans-serif;
+    background-image: linear-gradient(to top, var(--grisClaro) 0%, var(--blanco) 100%);;
+    line-height: 1.6;
+}
+h1{
+    font-size: 3.8rem;
+}
+h2{
+    text-align: center;
+    font-size: 2.8rem;
+    margin-bottom: 4rem;
+}
+h3{
+    font-size: 1.8rem;
+    margin: 1rem 0;
+}
+
+.titulo{
+    text-align: center;
+    margin-top: 2rem;
+    font-size: 3.2rem;
+    font-weight: normal;
+    text-transform: uppercase;
+    color: var(--oscuro);
+}
+.titulo span{
+    font-size: 2rem;
+}
+
+.contenedor{
+    max-width: 120rem;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+.boton{
+    display: inline-block;
+    background-color: var(--secundario);
+    color: var(--blanco);
+    padding: 1.5rem 3rem;
+    margin-top: 1rem;
+    font-size: 1.8rem;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-weight: bold;
+    border-radius: .5rem;
+    width: 90%;
+    text-align: center;
+    border: none;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+@media(min-width:768px){
+    .boton{
+        width: auto;
+    }
+}
+    
+.boton:hover{
+    background-color: var(--primario);
+    color: var(--oscuro);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.sombra{
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    background-color: var(--blanco);
+    padding: 3rem;
+    border-radius: 1.5rem;
+    margin-top: 2rem;
+}
+
+.w-100{
+    width: 100%;
+}
+
+@media(min-width:768px){
+    .w-100{
+        width: auto;
+    }
+}
+
+.flex{
+    display: flex;
+}
+
+.alinear-derecha{
+    justify-content: flex-end;
+}
+
+.nav-bg{
+    background-color: var(--secundario);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navegacion-principal{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+@media(min-width:768px){
+    .navegacion-principal{
+        flex-direction: row;
+    }
+}
+
+.navegacion-principal a{
+    color: var(--blanco);
+    text-decoration: none;
+    font-size: 2rem;
+    font-weight: 700;
+    padding: 1.5rem;
+    transition: all 0.3s ease;
+    text-align: center;
+}
+
+.navegacion-principal a:hover{
+    background-color: var(--primario);
+    color: var(--oscuro);
+    transform: translateY(-2px);
+}
+
+.hero{
+    background-image: url(../img/hero.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 450px;
+    position: relative;
+    margin-bottom: 4rem;
+    border-radius: 1rem;
+    overflow: hidden;
+}
+
+.contenido-hero{
+    position: absolute;
+    background-color: rgba(0, 0, 0, 0.7);
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+    text-align: center;
+}
+
+.contenido-hero h2,
+.contenido-hero p{
+    color: var(--blanco);
+    margin-bottom: 2rem;
+}
+
+.contenido-hero h2{
+    font-size: 3rem;
+}
+
+.contenido-hero .ubicacion{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.contenido-hero .ubicacion img{
+    width: 2rem;
+    height: 2rem;
+}
+
+/* ========== MEJORAS EN LOS SERVICIOS ========== */
+.servicios-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 4rem;
+    margin: 3rem 0;
+}
+
+@media(min-width: 768px){
+    .servicios-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 3rem;
+    }
+}
+
+.servicio-card {
+    background: var(--blanco);
+    border-radius: 1.5rem;
+    padding: 2.5rem;
+    text-align: center;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100%;
+}
+
+.servicio-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+}
+
+.servicio-imagen {
+    width: 100%;
+    max-width: 12rem;
+    height: 12rem;
+    margin: 0 auto 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.servicio-imagen img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+.servicio-card:hover .servicio-imagen img {
+    transform: scale(1.1);
+}
+
+.servicio-contenido {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.servicio-card h3 {
+    color: var(--secundario);
+    font-weight: 700;
+    font-size: 2.2rem;
+    margin-bottom: 1.5rem;
+    min-height: 5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.servicio-card p {
+    color: var(--gris);
+    line-height: 1.8;
+    font-size: 1.6rem;
+    margin: 0;
+}
+
+/* ========== MEJORAS EN EL FORMULARIO ========== */
+.formulario{
+    background: linear-gradient(135deg, var(--secundario) 0%, #006978 100%);
+    width: min(60rem, 100%);
+    margin: 4rem auto;
+    padding: 3rem;
+    border-radius: 1.5rem;
+    box-shadow: 0 15px 35px rgba(0, 151, 167, 0.2);
+}
+
+.formulario fieldset{
+    border: none;
+    margin: 0;
+    padding: 0;
+}
+
+.formulario legend{
+    text-align: center;
+    font-size: 2.4rem;
+    text-transform: uppercase;
+    font-weight: 700;
+    margin-bottom: 3rem;
+    color: var(--blanco);
+    padding-bottom: 1rem;
+    border-bottom: 2px solid var(--primario);
+    width: 100%;
+}
+
+.contenedor-campos{
+    display: grid;
+    gap: 2rem;
+}
+
+@media(min-width:768px){
+    .contenedor-campos{
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2.5rem;
+    }
+    
+    .campo:nth-child(3),
+    .campo:nth-child(4){
+        grid-column: 1 / span 2;
+    }
+}
+
+.campo{
+    margin-bottom: 0;
+}
+
+.campo label{
+    color: var(--blanco);
+    display: block;
+    font-weight: 600;
+    font-size: 1.6rem;
+    margin-bottom: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.campo input,
+.campo textarea{
+    width: 100%;
+    padding: 1.5rem;
+    border: none;
+    border-radius: 0.8rem;
+    font-family: 'Krub', sans-serif;
+    font-size: 1.6rem;
+    transition: all 0.3s ease;
+    background-color: rgba(255, 255, 255, 0.95);
+    border: 2px solid transparent;
+}
+
+.campo input:focus,
+.campo textarea:focus{
+    outline: none;
+    border-color: var(--primario);
+    box-shadow: 0 0 0 3px rgba(255, 193, 7, 0.2);
+    transform: translateY(-2px);
+}
+
+.campo input:hover,
+.campo textarea:hover{
+    background-color: var(--blanco);
+}
+
+.campo textarea{
+    height: 15rem;
+    resize: vertical;
+    min-height: 15rem;
+}
+
+.campo ::placeholder{
+    color: var(--gris);
+    opacity: 0.7;
+}
+
+.form-boton{
+    margin-top: 3rem;
+    text-align: center;
+}
+
+.form-boton .boton{
+    background-color: var(--primario);
+    color: var(--oscuro);
+    font-weight: 700;
+    padding: 1.8rem 4rem;
+    font-size: 1.8rem;
+    border: none;
+    transition: all 0.3s ease;
+    width: 100%;
+}
+
+.form-boton .boton:hover{
+    background-color: var(--blanco);
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+@media(min-width:768px){
+    .form-boton .boton{
+        width: auto;
+        padding: 1.8rem 6rem;
+    }
+}
+
+/* ========== MEJORAS EN IMÁGENES RESPONSIVE ========== */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Ajustes específicos para imágenes de servicios */
+.iconos img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* ========== FOOTER ========== */
+footer{
+    background-color: var(--oscuro);
+    padding: 3rem 0;
+    margin-top: 4rem;
+    text-align: center;
+}
+
+footer .final{
+    color: var(--blanco);
+    font-size: 1.6rem;
+    margin: 0;
+    opacity: 0.9;
+}

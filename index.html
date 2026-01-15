@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diseñador Freelancer</title>
+    <link rel="preconnect" href="styles/normalize.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Krub:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&display=swap"
+    rel="stylesheet">
+    <link rel="preload" href="styles/styles.css">
+    <link rel="stylesheet" href="styles/styles.css">
+</head>
+<body>
+    <header> 
+        <h1 class="titulo">Diego Ramirez <span>Desarrollador Web</span></h1>
+    </header>
+    
+    <div class="nav-bg">
+        <nav class="navegacion-principal contenedor">
+            <a href="index.html">Inicio</a>
+            <a href="nosotros.html">Nosotros</a>
+            <a href="#">Clientes</a>
+            <a href="#">Contacto</a>
+        </nav>
+    </div>
+
+    <section class ="hero">
+        <div class="contenido-hero">
+            <h2 class="titulo">Diseñador y Desarrollador <span>Freelancer</span></h2>   
+            <div class="ubicacion">
+                <img src="img/ubicacion-del-mapa.png" alt="Icono de ubicación">
+                <p>Tegucigalpa, Honduras</p>
+            </div>
+            <a class="boton" href="#contacto">Contactar</a>
+        </div>
+    </section>
+
+    <main class="contenedor sombra">
+        <h2>Mis Servicios</h2>
+
+        <div class="servicios-grid" id="servicios">
+            <div class="servicio-card">
+                <div class="servicio-imagen">
+                    <img src="img/sitio-web.png" alt="Diseño Web">
+                </div>
+                <div class="servicio-contenido">
+                    <h3>Diseño Web</h3>
+                    <p>Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a piece of classical Latin literature from 45 BC, making it over 2000 years old.</p>
+                </div>
+            </div>
+
+            <div class="servicio-card">
+                <div class="servicio-imagen">
+                    <img src="img/desarrollo-de-aplicaciones-moviles.png" alt="Aplicaciones Móviles">
+                </div>
+                <div class="servicio-contenido">
+                    <h3>Aplicaciones Móviles</h3>
+                    <p>Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a piece of classical Latin literature from 45 BC, making it over 2000 years old.</p>
+                </div>
+            </div>
+
+            <div class="servicio-card">
+                <div class="servicio-imagen">
+                    <img src="img/e-commerce.png" alt="E-Commerce">
+                </div>
+                <div class="servicio-contenido">
+                    <h3>E-Commerce</h3>
+                    <p>Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a piece of classical Latin literature from 45 BC, making it over 2000 years old.</p>
+                </div>
+            </div>
+        </div>
+
+        <section id="contacto">
+            <h2>Contacto</h2>
+            <form class="formulario">
+                <fieldset>
+                    <legend>Contáctanos, llena todos los campos</legend>
+                    <div class="contenedor-campos">
+                        <div class="campo">
+                            <label for="nombre">Nombre:</label>
+                            <input type="text" id="nombre" placeholder="Tu Nombre" required>
+                        </div>
+                        <div class="campo">
+                            <label for="email">Email:</label>
+                            <input type="email" id="email" placeholder="ejemplo@correo.com" required>
+                        </div>
+                        <div class="campo">
+                            <label for="telefono">Teléfono:</label>
+                            <input type="tel" id="telefono" placeholder="Tu número telefónico">
+                        </div>
+                        <div class="campo">
+                            <label for="mensaje">Mensaje:</label>
+                            <textarea id="mensaje" placeholder="Escribe tu mensaje aquí" required></textarea>
+                        </div>
+                    </div>
+                    <div class="form-boton">
+                        <input class="boton w-100" type="submit" value="Enviar Mensaje">
+                    </div>
+                </fieldset>
+            </form>
+        </section>
+    </main>
+ 
+     <footer>
+        <div class="contenedor">
+            <p class="final">Todos los derechos reservados. Diego Ramirez 2026</p>
+        </div>
+     </footer> 
+</body>
+</html>
